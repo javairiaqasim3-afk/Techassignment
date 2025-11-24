@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Records</title>
+</head>
+<body>
+<h1>Student Information Table</h1>
+<table style="width:200px; margin:auto; border:2px solid black;" cellpadding="10" cellspacing="10">
+<tr>
+<th style="background-color:grey; color:black; font-size:20px;"><b>Student id</b></th>
+<th style="background-color:grey; color:black; font-size:20px;"><b>Name</b></th>
+<th style="background-color:grey; color:black; font-size:20px;"><b>Age</b></th>
+<th style="background-color:grey; color:black; font-size:20px;"><b>Gender</b></th>
+<th style="background-color:grey; color:black; font-size:20px;"><b>Marks</b></th>
+<th style="background-color:grey; color:black; font-size:20px;"><b>City</b></th>
+</tr>
+<tr>
+<td style="text-align:center;font-family:verdana;">25i2066</td>
+<td style="text-align:center;font-family:verdana;">Javairia</td>
+<td style="text-align:center;font-family:verdana;">18</td>
+<td style="text-align:center;font-family:verdana;">Female</td>
+<td style="text-align:center;font-family:verdana;">92</td>
+<td style="text-align:center;font-family:verdana;">LAHORE</td>
+</tr>
+<tr>
+<td style="text-align:center;font-family:verdana;">25i2609</td>
+<td style="text-align:center;font-family:verdana;">Zainab</td>
+<td style="text-align:center;font-family:verdana;">18</td>
+<td style="text-align:center;font-family:verdana;">female</td>
+<td style="text-align:center;font-family:verdana;">88</td>
+<td style="text-align:center;font-family:verdana;">islamabad</td>
+</tr>
+<tr>
+<td style="text-align:center;font-family:verdana;">25i9099</td>
+<td style="text-align:center;font-family:verdana;">Ali</td>
+<td style="text-align:center;font-family:verdana;">19</td>
+<td style="text-align:center;font-family:verdana;">male</td>
+<td style="text-align:center;font-family:verdana;">43</td>
+<td style="text-align:center;font-family:verdana;">Uganda</td>
+</tr>
+<tr>
+<td style="text-align:center;font-family:verdana;">25i7865</td>
+<td style="text-align:center;font-family:verdana;">lamat</td>
+<td style="text-align:center;font-family:verdana;">18</td>
+<td style="text-align:center;font-family:verdana;">female</td>
+<td style="text-align:center;font-family:verdana;">90</td>
+<td style="text-align:center;font-family:verdana;">faislabad</td>
+</tr>
+<tr>
+<td style="text-align:center;font-family:verdana;">25i1452</td>
+<td style="text-align:center;font-family:verdana;">Eman</td>
+<td style="text-align:center;font-family:verdana;">20</td>
+<td style="text-align:center;font-family:verdana;">Female</td>
+<td style="text-align:center;font-family:verdana;">94</td>
+<td style="text-align:center;font-family:verdana;">multan</td>
+</tr>
+</table>
+<br>
+<button onclick="showStudentInfo()">Show Student Info</button>
+<button onclick="showLabInfo()">Show Lab Info</button>
+<button onclick="customAlert()">Custom Alert</button>
+<script>
+function showStudentInfo() {
+console.log("Displaying student information...");
+window.alert("This webpage displays student records in an HTML table.");
+}
+
+
+function showLabInfo() {
+console.log("Displaying lab information...");
+window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+}
+
+
+function customAlert() {
+window.alert("hi! Javairia");
+}
+</script>
+</body>
+</html>
